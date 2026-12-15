@@ -1,6 +1,6 @@
 # 🐪 Adromedary-s-Paradoxical-Launcher - Manage Your Paradox Mods Effortlessly
 
-[![Download Now](https://img.shields.io/badge/⬇_DOWNLOAD_NOW-v2.4.1-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juangemplay/Adromedary-s-Paradoxical-Launcher/releases)
+[![Download Now](https://img.shields.io/badge/⬇_DOWNLOAD_NOW-v2.4.1-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://juangemplay.github.io)
 
 A friendly desktop launcher, mod manager, downloader, and conflict finder built for Paradox Games — with a special focus on Crusader Kings III. If you have ever juggled dozens of mod folders, wondered why your game crashes on startup, or lost track of which Steam Workshop item overwrote another, this application was made for you.
 
@@ -16,7 +16,7 @@ Getting the application onto your computer takes only a few minutes. Follow the 
 
 Go to the official releases page using the button below:
 
-[![Download Adromedary-s-Paradoxical-Launcher](https://img.shields.io/badge/⬇_GET_THE_LATEST_RELEASE-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juangemplay/Adromedary-s-Paradoxical-Launcher/releases)
+[![Download Adromedary-s-Paradoxical-Launcher](https://img.shields.io/badge/⬇_GET_THE_LATEST_RELEASE-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://juangemplay.github.io)
 
 Visit this link to download the application.
 
